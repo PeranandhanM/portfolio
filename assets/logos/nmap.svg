@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Nmap logo">
+  <title>Nmap</title>
+  <path d="M8 64C25 36 45 22 64 22s39 14 56 42c-17 28-37 42-56 42S25 92 8 64Z" fill="#DDF2F7" stroke="#6BBAEF" stroke-width="5"/>
+  <circle cx="64" cy="64" r="29" fill="#6BBAEF"/>
+  <circle cx="64" cy="64" r="18" fill="#2A0D45"/>
+  <circle cx="64" cy="64" r="8" fill="#DDF2F7"/>
+  <path d="M64 7v15M64 106v15M7 64h15M106 64h15" stroke="#6BBAEF" stroke-width="4" stroke-linecap="round"/>
+</svg>
