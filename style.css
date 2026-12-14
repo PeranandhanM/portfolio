@@ -1211,3 +1211,51 @@ body > footer {
         font-size: 13px;
     }
 }
+
+
+/* ================= SKILL CATEGORIES ================= */
+
+.skills-categories {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.skill-category {
+    width: 100%;
+}
+
+.skill-category-title {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 16px 20px;
+    margin: 0 0 20px;
+    border: 1px solid rgba(255, 110, 45, 0.45);
+    border-radius: 12px;
+    background: rgba(255, 90, 30, 0.08);
+    color: #ff985c;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.skill-category .skills-grid {
+    margin-top: 0;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+
+    .skills-categories {
+        gap: 28px;
+    }
+
+    .skill-category-title {
+        padding: 14px 12px;
+        font-size: 17px;
+        margin-bottom: 16px;
+    }
+
+}
