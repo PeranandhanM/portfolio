@@ -1109,3 +1109,105 @@ body > footer {
         overflow-wrap: anywhere;
     }
 }
+
+
+/* ================= SKILL CATEGORIES ================= */
+
+.skill-category {
+    margin-top: 38px;
+    width: 100%;
+}
+
+.category-title {
+    color: #ff873f;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    padding-left: 12px;
+    border-left: 3px solid #ff7135;
+}
+
+.skill-category .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+}
+
+.skill-category .skill-card {
+    min-width: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 22px 12px;
+}
+
+.skill-category .skill-card img,
+.skill-symbol {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.skill-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff9a5c;
+    border: 1.5px solid rgba(255, 135, 63, 0.65);
+    border-radius: 10px;
+    background: rgba(255, 105, 45, 0.10);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.skill-category .skill-card h3 {
+    font-size: 14px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    margin: 0;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1000px) {
+    .skill-category .skills-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+    .skill-category {
+        margin-top: 30px;
+    }
+
+    .category-title {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .skill-category .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .skill-category .skill-card {
+        padding: 18px 8px;
+    }
+
+    .skill-category .skill-card img,
+    .skill-symbol {
+        width: 36px;
+        height: 36px;
+    }
+
+    .skill-category .skill-card h3 {
+        font-size: 13px;
+    }
+}
