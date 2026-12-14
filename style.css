@@ -1078,3 +1078,34 @@ body > footer {
         transition: none;
     }
 }
+
+/* ================= MOBILE-ONLY OPTIMIZATION ================= */
+
+@media (max-width: 700px) {
+
+    /* Reduce background glow workload */
+    body::before,
+    body::after {
+        width: 280px;
+        height: 280px;
+        filter: blur(75px);
+        opacity: 0.10;
+    }
+
+    /* Prevent horizontal overflow */
+    .section-container,
+    .hero-container,
+    .contact-grid {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    /* Keep long text inside mobile screen */
+    .hero-name,
+    .hero-title,
+    .intro-text,
+    .timeline-content,
+    .contact-content {
+        overflow-wrap: anywhere;
+    }
+}
