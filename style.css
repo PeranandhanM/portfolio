@@ -1285,12 +1285,12 @@ body > footer {
     padding: 14px 20px !important;
 
     text-align: center !important;
-    color: #ff985c !important;
+    color: #ffffff !important;
     font-size: 20px !important;
     font-weight: 700 !important;
     letter-spacing: 1px;
 
-    background: rgba(255, 90, 30, 0.09) !important;
+    background: #000000 !important;
     border: 1px solid rgba(255, 110, 45, 0.5) !important;
     border-radius: 12px !important;
 
